@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiSignUpProfile.Views.SignupPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Sign Up">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="14">
+
+            <Label Text="Create Account" FontSize="24" FontAttributes="Bold" />
+
+            <Label Text="Username" />
+            <Entry x:Name="UsernameEntry" Placeholder="Enter username" />
+
+            <Label Text="Email" />
+            <Entry x:Name="EmailEntry" Placeholder="Enter email" Keyboard="Email" />
+
+            <Label Text="Password" />
+            <Entry x:Name="PasswordEntry" Placeholder="Enter password" IsPassword="True" />
+
+            <Label Text="Confirm Password" />
+            <Entry x:Name="ConfirmPasswordEntry" Placeholder="Confirm password" IsPassword="True" />
+
+            <Label x:Name="ErrorLabel"
+                   TextColor="Red"
+                   IsVisible="False"
+                   FontAttributes="Bold" />
+
+            <Button Text="Sign Up"
+                    Clicked="OnSignUpClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

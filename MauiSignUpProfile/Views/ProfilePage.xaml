@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiSignUpProfile.Views.ProfilePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Profile">
+
+    <VerticalStackLayout Padding="24" Spacing="14">
+
+        <Label Text="Profile" FontSize="24" FontAttributes="Bold" />
+
+        <Label Text="Signup successful!"
+               FontSize="16"
+               FontAttributes="Bold" />
+
+        <Frame Padding="16">
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Username:" FontAttributes="Bold" />
+                <Label x:Name="UsernameLabel" />
+
+                <Label Text="Email:" FontAttributes="Bold" />
+                <Label x:Name="EmailLabel" />
+            </VerticalStackLayout>
+        </Frame>
+
+        <Label Text="(For security, your password is not displayed.)"
+               FontAttributes="Italic" />
+
+        <Button Text="Sign Out"
+                Clicked="OnSignOutClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>
